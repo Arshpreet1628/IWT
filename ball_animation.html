@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ball animation</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        .ball{
+            height: 100px;
+            width: 100px;
+            background-color: lightcoral;
+            border-radius: 50%;
+            animation-name: ball;
+            animation-duration: 10s;
+            animation-iteration-count: infinite;
+
+
+        }
+        @keyframes ball{
+            0%{
+                transform: translate(0px,0px);
+            }
+            20%{
+                transform: translate(200px,300px);
+            }
+            40%{
+                 transform: translate(300px,0px);
+  
+            }
+            60%{
+                 transform: translate(500px,300px);
+
+            }
+            80%{
+                transform:translate(600px,0px) ;
+
+            }
+            100%{
+                transform: translate(250px,150px);
+            } 
+
+         }
+      
+    </style>
+</head>
+<body>
+    <div class="ball"></div>
+    
+</body>
+</html>

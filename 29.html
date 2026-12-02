@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent {
+            background-color: beige;
+            height: 300px;
+            width: 300px;
+            border: 5px solid brown;
+            /* animation-name: animation1;
+            animation-duration: 10s;
+            animation-delay: 2s; */
+            /* animation-iteration-count: infinite; */
+            /* animation-direction: alternate; */
+            /* animation: animation1 5s ease-in-out 2s infinite reverse; */
+            /*shorthand property */
+             animation: animation1 5s , animation2 5s;
+             /* animation-fill-mode: forwards; */
+             position: relative;
+        }
+
+        @keyframes animation1 {
+            from {
+                transform: translateX(0px);
+            }
+
+            to {
+                transform: translateX(500px);
+            }
+
+            0% {
+                background-color: lightcyan;
+            }
+
+            20% {
+                background-color: lightcoral;
+            }
+
+            40% {
+                background-color: lightgreen;
+            }
+
+            60% {
+                background-color: lightsalmon;
+            }
+
+            80% {
+                background-color: lightseagreen;
+            }
+
+            100% {
+                background-color: lightpink;
+            }
+
+            
+        }
+            @keyframes animation2{
+                 from {
+                     transform: rotate(45deg);
+            }
+
+            to {
+                transform: rotate(85deg);
+            }
+
+            }
+        
+    </style>
+</head>
+
+<body>
+    <div class="parent"></div>
+</body>
+
+</html>

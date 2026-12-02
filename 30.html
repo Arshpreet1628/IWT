@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .child{
+            width:200px;
+            height:200px;
+            border:2px solid black;
+            animation-name: animation1;
+            animation-duration:8s;
+            position: relative;
+            animation-timing-function: linear;
+            animation-delay: 2s;
+            animation-iteration-count: infinite;
+            animation-direction: normal;
+        }
+
+        @keyframes animation1{
+            0%{
+                transform:translate(0px, 0px);
+                background-color:blue;
+            }
+            25%{
+                transform:translate(400px, 0px);
+                background-color:yellow;
+            }
+            50%{
+                transform:translate(400px, 400px);
+                background-color:brown;
+            }
+            75%{
+                transform:translate(0px, 400px);
+                background-color:red;
+            }
+            100%{
+                transform:translate(0px, 0px);
+                background-color:blue;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="child"> </div>
+</body>
+</html>
